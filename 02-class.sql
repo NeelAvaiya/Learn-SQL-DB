@@ -1,0 +1,12 @@
+-- CREATE TABLE ipl_players (
+--     player_id SERIAL PRIMARY KEY,
+--     name VARCHAR(100) NOT NULL,
+--     team VARCHAR(50),
+--     role VARCHAR(50),
+--     runs_score INT CHECK (runs_score > 0),
+--     wickets_taken INT CHECK (wickets_taken > 0),
+--     auction_price_crores INT
+-- );
+
+-- ALTER TABLE ipl_players
+-- ADD COLUMN nickname VARCHAR(50);
